@@ -1,0 +1,5 @@
+pytest
+pytest-playwright
+pytest-base-url
+pytest-html
+openpyxl

@@ -1,0 +1,9 @@
+# Python / pytest
+__pycache__/
+.pytest_cache/
+
+# Kết quả chạy test: report HTML, junit.xml, bản sao lưu Excel
+reports/
+
+# File khoá tạm khi đang mở Excel
+~$*.xlsx
