@@ -1,0 +1,12 @@
+# Repo này chỉ chứa project OrangeHRM.
+# Các project / file khác trong thư mục làm việc không đưa lên Git.
+Project-2/
+automation-project/
+TestCases_SauceDemo_RestfulBooker.xlsx
+main.py
+
+# Cấu hình IDE (PyCharm)
+.idea/
+
+# File khoá tạm khi đang mở Excel
+~$*.xlsx
